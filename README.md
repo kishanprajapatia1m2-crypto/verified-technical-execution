@@ -24,11 +24,6 @@ Use this skill when writing, changing, debugging, reviewing, or deploying code, 
 
 - `SKILL.md`: the skill instructions
 
-## Works well with
-
-- [root-cause-decision-analysis](#) for bugs
-- [adaptive-research-and-improvement](#) for fast-changing tools
-
 ## Limits
 
 This skill has not been formally benchmarked, so test it on your own tasks first.
